@@ -1,0 +1,16 @@
+paypal
+bankofamerica
+wellsfargo
+chase
+usaa
+navyfederal
+microsoft
+outlook
+google
+apple
+amazon
+netflix
+faccebook
+instagram
+linkedin
+github
